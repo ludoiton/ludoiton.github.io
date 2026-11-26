@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ludoi Ton’s research on customizable AI image descriptions for blind and low-vision users.">
+  <title>Discontent With Content Alone | Ludoi Ton</title>
+  <link rel="stylesheet" href="research.css?v=research-copy">
+  <link rel="stylesheet" href="project-header.css?v=shared">
+  <script src="portfolio-header.js?v=new-tab" defer></script>
+</head>
+<body>
+  <header class="portfolio-header" id="top" data-page="research"></header>
+  <main class="page">
+    <div class="opening">
+      <h1>Discontent With Content Alone</h1>
+      <p class="kicker">University of Washington <span>/</span> Inclusive Design Lab</p>
+      <p class="subtitle">Investigating Stylistic Variation and Customization Preferences in AI-Generated Image Descriptions for Blind and Low Vision People</p>
+      <dl class="details">
+        <div><dt>Role</dt><dd>Undergraduate Research Assistant, mentored by <strong class="mentor">Lucy Jiang</strong> at the Inclusive Design Lab</dd></div>
+        <div><dt>Skills learned</dt><dd>Survey design, qualitative coding, thematic analysis</dd></div>
+        <div><dt>Research output</dt><dd>Co-authored manuscript. We hope to submit it to ASSETS 2027.</dd></div>
+      </dl>
+    </div>
+    <nav class="contents" aria-label="On this page">
+      <a href="#overview">Overview</a><a href="#challenge">The challenge</a><a href="#contributions">Contributions</a><a href="#impact">Impact</a><a href="#reflection">Reflection</a>
+    </nav>
+    <section class="spread" id="overview">
+      <h2>Overview</h2>
+      <p class="lead">AI-generated image descriptions help blind and low-vision (BLV) people access visual information. Most tools offer limited control over how those descriptions are written. We explored how writing style affects perceived credibility and usefulness.</p>
+    </section>
+    <section class="spread" id="challenge">
+      <h2>The challenge</h2>
+      <div>
+        <p><strong>For users.</strong> Commercial apps such as Be My AI and Seeing AI offer a single AI writing style. For example, some people prefer a concise description, while others need more detail to make sense of an image.</p>
+        <p><strong>For designers.</strong> Prior research offers guidance on video descriptions and alt text. Designers have less guidance on which writing styles work well when describing photographs.</p>
+      </div>
+    </section>
+    <section class="contributions" id="contributions">
+      <h2>My contributions</h2>
+      <section class="spread contribution specificity">
+        <h3 class="contribution-pill">Defining specificity</h3>
+        <div><p>Prior research framed specificity around the details relevant to a user’s intent. We initially treated longer descriptions as more specific, which risked counting extra words as extra information.</p>
+        <p>Participants evaluated photos they hadn’t taken and were given no purpose or personal context for viewing them. I helped narrow the definition to the amount and precision of visual information a description provided.</p></div>
+      </section>
+      <section class="spread contribution">
+        <h3 class="contribution-pill">Choosing images</h3>
+        <div><p>I reviewed prior image-description studies and built an archive of photographs taken by BLV users. I grouped the photographs by area, object, and identity, then classified possible uses as lower or higher stakes.</p></div>
+      </section>
+      <figure class="image-study">
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Example study images by category and potential stakes">
+          <table>
+            <thead><tr><td></td><th scope="col">Area</th><th scope="col">Object</th><th scope="col">People</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Low</th><td><img src="study-dining.webp" alt="Round wooden dining table with flowers beneath a chandelier" width="1000" height="889" loading="lazy"></td><td><img src="study-figurine.webp" alt="Painted figurine with hands pressed together in front of window blinds" width="849" height="1000" loading="lazy"></td><td><img src="study-cat.webp" alt="A tabby cat resting with its eyes closed" width="1000" height="989" loading="lazy"></td></tr>
+              <tr><th scope="row">High</th><td><img src="study-laundry.webp" alt="Shared laundry room with white washers and dryers, with several doors open" width="1000" height="908" loading="lazy"></td><td><img src="study-package.webp" alt="A hand holding a box labeled Psoriasin Gel" width="1000" height="962" loading="lazy"></td><td><img src="study-person.webp" alt="A person in a leaf-patterned cardigan seated on a sofa, with their face blurred" width="1000" height="964" loading="lazy"></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption>Examples from three datasets combined from prior studies. Stakes reflect possible contexts of use.</figcaption>
+      </figure>
+      <div class="spread decisions">
+        <h4>Classifying the stakes</h4>
+        <div><p><strong>Area.</strong> In a shared laundry room, an inaccurate description of the layout or equipment could make it harder to navigate safely or operate a machine.</p>
+        <p><strong>Object.</strong> An inaccurate description of a medication or nutrition label could lead to a dosing error or allergen exposure.</p></div>
+      </div>
+      <section class="spread contribution">
+        <h3 class="contribution-pill">Coding responses</h3>
+        <div><p>I used affinity analysis to review and code survey responses about writing-style preferences. Some responses described distrust of the image’s content, which made it hard to isolate reactions to the wording.</p>
+        <p>I coded those responses as off-target and excluded them from the writing-style analysis. This kept content-related distrust from being counted as a reaction to the description’s style.</p></div>
+      </section>
+    </section>
+    <section class="spread" id="impact">
+      <h2>Impact</h2>
+      <div><p>We’re reviewing and refining the manuscript with the goal of submitting it to ASSETS 2027.</p></div>
+    </section>
+    <section class="spread impact" id="reflection">
+      <h2>Reflection</h2>
+      <div>
+        <p>I learned:</p>
+        <ul>
+          <li><strong>How to build complex surveys in Qualtrics.</strong> I used Loop &amp; Merge and survey logic to present image-description comparisons.</li>
+          <li><strong>How to code responses qualitatively.</strong> I grouped survey responses by theme and coded comments about distrust of the image itself as off-topic for the writing-style analysis.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="page masthead"><a href="index.html">Ludoi Ton</a><a href="#top">Back to top</a></footer>
+</body>
+</html>
